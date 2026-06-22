@@ -20,7 +20,7 @@ const wordings = {
   },
   home: {
     title: 'Soy Andrea Hernandez',
-    subtitle: 'Ssr. Front End Developer',
+    subtitle: 'Sr. Front End Developer',
     cv: 'Currículum',
   },
   skill: {
